@@ -1,0 +1,9 @@
+@ARTICLE{Tang_2026_CODE,
+  author={Tang, Wei and He, Fazhi and Liu, Yu and Zhao, Shengjie},
+  journal={Pattern Recognition}, 
+  title={CODE: Multimodal medical image fusion via conditional diffusion model}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={115467},
+  doi={10.1016/j.patcog.2026.115467}}
