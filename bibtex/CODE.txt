@@ -3,7 +3,7 @@
   journal={Pattern Recognition}, 
   title={CODE: Multimodal medical image fusion via conditional diffusion model}, 
   year={2026},
-  volume={},
+  volume={185},
   number={},
   pages={115467},
   doi={10.1016/j.patcog.2026.115467}}
